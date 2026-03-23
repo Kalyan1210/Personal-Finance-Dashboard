@@ -274,8 +274,8 @@ with col_right:
         **PLOTLY_THEME,
         height=300, margin=dict(t=20, b=20, l=0, r=20),
         showlegend=True,
-        legend=dict(font=dict(size=10)),
     )
+    fig_donut.update_layout(legend=dict(font=dict(family="IBM Plex Mono", size=10)))
     st.plotly_chart(fig_donut, use_container_width=True)
 
 # ── Row 2: Spending over time (line) + per-account breakdown ─────────────────
